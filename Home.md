@@ -8,4 +8,19 @@ MindMaster supports students who cannot afford subscription based flash or stude
 
 ## Database Schema 
 
-## App Screens and Descriptions of Blocks 
+## App Screens and Descriptions of Blocks
+
+### LoginScreen 
+
+### mainScreen 
+
+### cardCreationScreen 
+
+### cardDeckScreen
+
+### quickQuizScreen
+
+### SettingScreen 
+
+
+
