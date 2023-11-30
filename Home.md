@@ -11,6 +11,7 @@ MindMaster supports students who cannot afford subscription based flash or stude
 ## App Screens and Descriptions of Blocks
 
 ### LoginScreen 
+![image](https://github.com/DRRoche/MindMaster/assets/90437529/1ccc3c0a-3e9f-446f-95ca-d471f1a02454)
 
 ### mainScreen 
 
