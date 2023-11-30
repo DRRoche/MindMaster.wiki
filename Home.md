@@ -12,7 +12,7 @@ MindMaster supports students who cannot afford subscription based flash or stude
 
 ### LoginScreen 
 
-<img width="722" alt="signincode" src="https://github.com/DRRoche/MindMaster/assets/90437529/944e414a-e91e-48c3-a139-e52dd15ec7d8">
+<img width="722" alt="signincode" src="https://github.com/DRRoche/MindMaster/assets/90437529/944e414a-e91e-48c3-a139-e52dd15ec7d8"> <br>
 
 
 <img width="700" alt="signinup" src="https://github.com/DRRoche/MindMaster/assets/90437529/6f025db4-af90-409d-8450-50fee5d3242a">
