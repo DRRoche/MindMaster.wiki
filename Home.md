@@ -13,7 +13,7 @@ MindMaster supports students who cannot afford subscription based flash or stude
 ### LoginScreen 
 
 
-<img width="598" alt="signinup" src="https://github.com/DRRoche/MindMaster/assets/90437529/6f025db4-af90-409d-8450-50fee5d3242a">
+<img width="700" alt="signinup" src="https://github.com/DRRoche/MindMaster/assets/90437529/6f025db4-af90-409d-8450-50fee5d3242a">
 "> <br>
 In the screenshot above we have to function. <br>
 Signup Function: The signup function takes the information the user inputs and inputs it into firebase's signup function provided by thunkable. If the user wants to save their user information to their device, it will be stored onto variable email and variable password. <br>
