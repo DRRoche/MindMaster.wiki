@@ -17,8 +17,8 @@ MindMaster supports students who cannot afford subscription based flash or stude
 
 <img width="700" alt="signinup" src="https://github.com/DRRoche/MindMaster/assets/90437529/6f025db4-af90-409d-8450-50fee5d3242a"> <br>
 In the screenshot above we have two functions. <br>
-Signup Function: The signup function takes the information the user inputs and inputs it into firebase's signup function provided by thunkable. If the user wants to save their user information to their device, it will be stored onto variable email and variable password. <br>
-Signin Function: The signin function takes the user inputed information and sends that to firebase's to authenticate the user. If there's an error like incorrect password or email, the error will be shown in the error label. Also, the signin function has a check to make sure it has deckCount and deckHolder object in the firebase, if not, it will create it in the users object in firebase's realtime database. <br>
+Signup Function: The signup function takes the information the user inputs and inputs it into Firebase's signup function provided by Thunkable. If the user wants to save their user information to their device, it will be stored on a variable email and variable password. <br>
+Signin Function: The signin function takes the user input information and sends that to Firebase to authenticate the user. If there's an error like an incorrect password or email, the error will be shown in the error label. Also, the signin function has a check to make sure it has deckCount and deckHolder objects in the Firebase, if not, it will create it in the user's object in Firebase's Realtime database. <br>
 
 ### mainScreen 
 
