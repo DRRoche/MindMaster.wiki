@@ -4,6 +4,7 @@
 MindMaster supports students who cannot afford subscription based flash or students who don't have much time to make up ways to study for themselves and are always on the move. MindMaster is an app, and also web-based, that provides a free and easy way to create study sets on the go. Users can create decks that store flashcards and from these flashcards, MindMaster can quickly generate quizzes.
 
 ## Full-Stack Diagram 
+<img width="599" alt="fullstack" src="https://github.com/DRRoche/MindMaster/assets/90437529/af2d45be-9fac-4898-8419-075892d85a40">
 
 
 ## Database Schema 
