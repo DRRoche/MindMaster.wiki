@@ -9,6 +9,63 @@ MindMaster supports students who cannot afford subscription based flash or stude
 
 ## Database Schema 
 
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "users": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "cardDeckHolder": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "cardCount": { "type": "integer" },
+                "cards": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "properties": {
+                      "back": {
+                        "type": "object",
+                        "properties": {
+                          "correct": { "type": ["string", "boolean"] },
+                          "incorrect1": { "type": ["string", "boolean"] },
+                          "incorrect2": { "type": ["string", "boolean"] },
+                          "incorrect3": { "type": ["string", "boolean"] }
+                        },
+                        "required": ["correct"]
+                      },
+                      "front": { "type": "string" },
+                      "questionType": { "type": "string", "enum": ["multichoice", "truefalse"] }
+                    },
+                    "required": ["back", "front", "questionType"]
+                  }
+                }
+              },
+              "required": ["cardCount", "cards"]
+            }
+          },
+          "deckCount": { "type": "integer" },
+          "personalInfo": {
+            "type": "object",
+            "properties": {
+              "userName": { "type": "string" }
+            },
+            "required": ["userName"]
+          }
+        },
+        "required": ["cardDeckHolder", "deckCount", "personalInfo"]
+      }
+    }
+  },
+  "required": ["users"]
+}
+
+
 ## App Screens and Descriptions of Blocks
 
 ### LoginScreen 
