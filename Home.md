@@ -46,6 +46,8 @@ Signin Function: The signin function takes the user input information and sends 
 ### quickQuizScreen
 
 ### SettingScreen 
+<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/90437529/aaf74e2e-5cc6-43ae-b2b8-44c2ad0ddf22">
+
 ![image](https://github.com/DRRoche/MindMaster/assets/90437529/b4b635a5-3a08-4515-8218-b8a0afb7ffd0)
 <img width="713" alt="setting1" src="https://github.com/DRRoche/MindMaster/assets/90437529/e5cf1ab4-bc44-427b-bbfe-835e91c70790"><br>
 The confirm_Password_Btn is used to check to make sure the user-inputted password is the same as the password stored in Firebase. In addition to this, if the user is trying to reset their password and they click the option on the UI, then when they click confirm passwords, the app will send the user an email to reset their password. 
