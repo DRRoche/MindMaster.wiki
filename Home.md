@@ -10,7 +10,8 @@ MindMaster supports students who cannot afford subscription based flash or stude
 ## Database Schema 
 
 
-<img width="314" alt="databaseschema" src="https://github.com/DRRoche/MindMaster/assets/90437529/64d3dd6b-bfde-4d64-91d6-73fa4b59f1bd">
+<img width="330" alt="realdatabaseschema" src="https://github.com/DRRoche/MindMaster/assets/90437529/5e2d7741-5b29-4fa3-9f30-f9d9bf6e70be">
+
 
 
 ## App Screens and Descriptions of Blocks
