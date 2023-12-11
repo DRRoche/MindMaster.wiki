@@ -9,61 +9,8 @@ MindMaster supports students who cannot afford subscription based flash or stude
 
 ## Database Schema 
 
-{
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "type": "object",
-  "properties": {
-    "users": {
-      "type": "object",
-      "additionalProperties": {
-        "type": "object",
-        "properties": {
-          "cardDeckHolder": {
-            "type": "object",
-            "additionalProperties": {
-              "type": "object",
-              "properties": {
-                "cardCount": { "type": "integer" },
-                "cards": {
-                  "type": "object",
-                  "additionalProperties": {
-                    "type": "object",
-                    "properties": {
-                      "back": {
-                        "type": "object",
-                        "properties": {
-                          "correct": { "type": ["string", "boolean"] },
-                          "incorrect1": { "type": ["string", "boolean"] },
-                          "incorrect2": { "type": ["string", "boolean"] },
-                          "incorrect3": { "type": ["string", "boolean"] }
-                        },
-                        "required": ["correct"]
-                      },
-                      "front": { "type": "string" },
-                      "questionType": { "type": "string", "enum": ["multichoice", "truefalse"] }
-                    },
-                    "required": ["back", "front", "questionType"]
-                  }
-                }
-              },
-              "required": ["cardCount", "cards"]
-            }
-          },
-          "deckCount": { "type": "integer" },
-          "personalInfo": {
-            "type": "object",
-            "properties": {
-              "userName": { "type": "string" }
-            },
-            "required": ["userName"]
-          }
-        },
-        "required": ["cardDeckHolder", "deckCount", "personalInfo"]
-      }
-    }
-  },
-  "required": ["users"]
-}
+
+<img width="314" alt="databaseschema" src="https://github.com/DRRoche/MindMaster/assets/90437529/64d3dd6b-bfde-4d64-91d6-73fa4b59f1bd">
 
 
 ## App Screens and Descriptions of Blocks
