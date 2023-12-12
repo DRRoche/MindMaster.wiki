@@ -45,6 +45,8 @@ Signin Function: The signin function takes the user input information and sends 
 
 ### quickQuizScreen
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/53d2b50c-5fb8-4643-aeff-a7e29e99c3c7">
+<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/6521bcbc-d006-48ce-b678-1170d990eec5">
+<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/68c00189-b8c6-4db9-8a66-9577d91ba127">
 
 ### SettingScreen 
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/90437529/aaf74e2e-5cc6-43ae-b2b8-44c2ad0ddf22">
