@@ -44,9 +44,7 @@ Signin Function: The signin function takes the user input information and sends 
 ### cardDeckScreen
 
 ### quickQuizScreen
-https://cdn.discordapp.com/attachments/1149792880513265684/1183832125343010946/image.png?ex=6589c495&is=65774f95&hm=44b2d80e4ac921e4a094cb437de55b0dd846a3e8d318bca02d4792c7abee213b&
-https://cdn.discordapp.com/attachments/1149792880513265684/1183833674702135346/image.png?ex=6589c606&is=65775106&hm=243751dd269475bacaca4eb0870b5be1d49b858ce76466cded06ee8a0b53f7f9&
-https://cdn.discordapp.com/attachments/1149792880513265684/1183833784425140364/image.png?ex=6589c620&is=65775120&hm=b7cfb608427b8515fed3df8e0767cf5c1707201532aaa4496d224f83ff5c7324&
+<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/53d2b50c-5fb8-4643-aeff-a7e29e99c3c7">
 
 ### SettingScreen 
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/90437529/aaf74e2e-5cc6-43ae-b2b8-44c2ad0ddf22">
