@@ -48,11 +48,11 @@ Signin Function: The signin function takes the user input information and sends 
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/6521bcbc-d006-48ce-b678-1170d990eec5">
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/68c00189-b8c6-4db9-8a66-9577d91ba127">
 
-<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/ce2b09db-e3a2-40bf-a97f-1357dc5a83f8">
-<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/f0c04dcb-387e-450c-b5a7-b98dc176da90">
-<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/c2400dca-0446-418d-babd-9d991ad8db59">
-<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/535c19f3-3ea2-4bf6-a6d4-b60635305b58">
-<img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/6f3c08bd-aeae-4f19-9acf-a818e1e4812a">
+<img width="400" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/ce2b09db-e3a2-40bf-a97f-1357dc5a83f8">
+<img width="400" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/f0c04dcb-387e-450c-b5a7-b98dc176da90">
+<img width="400" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/c2400dca-0446-418d-babd-9d991ad8db59">
+<img width="400" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/535c19f3-3ea2-4bf6-a6d4-b60635305b58">
+<img width="400" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/6f3c08bd-aeae-4f19-9acf-a818e1e4812a">
 
 ### SettingScreen 
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/90437529/aaf74e2e-5cc6-43ae-b2b8-44c2ad0ddf22">
