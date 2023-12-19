@@ -33,7 +33,7 @@ Signin Function: The signin function takes the user input information and sends 
 ### mainScreen 
 
 ### cardCreationScreen 
-<img width="599" alt="fullstack" src="https://github.com/DRRoche/MindMaster/docs/MindMasterBanner.png">
+<img src="https://github.com/DRRoche/MindMaster/blob/main/docs/MindMasterBanner.png">
 <img alt="cardcreatemulti" src=https://github.com/DRRoche/MindMaster/assets/123427914/35362bcd-a4e4-4ff7-8872-ffcc8261cd31>
 <img alt="cardcreatetruefalse" src=https://github.com/DRRoche/MindMaster/assets/123427914/e895b335-776c-49e8-b479-a655c869db16>
 <img alt="cardcreatedeckselect" src=https://github.com/DRRoche/MindMaster/assets/123427914/8cabc7c0-4572-4b98-a727-40f00ea278d6>
