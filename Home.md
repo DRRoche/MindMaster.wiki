@@ -57,6 +57,7 @@ Signin Function: The signin function takes the user input information and sends 
 <img width="600" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/c2400dca-0446-418d-babd-9d991ad8db59">
 <img width="600" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/535c19f3-3ea2-4bf6-a6d4-b60635305b58">
 <img width="600" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/6f3c08bd-aeae-4f19-9acf-a818e1e4812a">
+Because the quiz can have two seperate types of questions (multiple chhoice / true or false) the code had to be made to account for that when making the quiz. This is done by chacking the question type of the current card before its question is generated. This is possible since when the card is created the user has to chose what type of question the card will have and this trait is saved into our database. Then when the question is being made we simply check the saved question type to see how to generate the card. Each question type has been given its own function in the code to help make this precoess easier, so when a card type is determined the corresponding function is called to generate the card.
 
 ### SettingScreen 
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/90437529/aaf74e2e-5cc6-43ae-b2b8-44c2ad0ddf22">
