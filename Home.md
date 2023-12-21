@@ -46,7 +46,12 @@ Signin Function: The signin function takes the user input information and sends 
 <br>
 
 ### cardDeckScreen
-<img width
+![cardviewer](https://github.com/DRRoche/MindMaster/assets/90418024/924aead9-7f9d-401b-87aa-a3080f8bbe82)
+![deckscreen](https://github.com/DRRoche/MindMaster/assets/90418024/7593f5f5-4bbf-4383-9784-53a06e0c526c)
+![cardscreen](https://github.com/DRRoche/MindMaster/assets/90418024/9ed7a43f-0dc9-4895-88a7-c868a24df1c7)
+![main12](https://github.com/DRRoche/MindMaster/assets/90418024/801c4d29-be6e-4eaf-b6b7-1dd6d9990570)
+
+The deck item clicked, is the main function behind the showing of the deck/card list. Click on deck items revolves around the state that your currently in when viewing the list. The first view state is deck. This is the state your in whenever you open the deck viewer screen. When you are in deck state, and you click on an item in the list, the current deck you are viewing will be updated, and you state will be changed. The state it will be changed to card. This state means that your currently viewing cards. When you click on objects in the list in the cards state, you will have you state changed to inCard, meaning that your in the card viewing its contents. 
 
 ### quickQuizScreen
 <img width="266" alt="settingpic" src="https://github.com/DRRoche/MindMaster/assets/123436875/53d2b50c-5fb8-4643-aeff-a7e29e99c3c7">
